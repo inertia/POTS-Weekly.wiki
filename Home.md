@@ -1,5 +1,3 @@
-Welcome to the POTS Weekly wiki!
-
 # 破週報總目錄
 
 ## 創刊時期
